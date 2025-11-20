@@ -7,6 +7,12 @@ node_modules/
 dist/
 build/
 out/
+target/
+
+# Maven
+*.jar
+*.war
+*.ear
 
 # IDE
 .idea/
